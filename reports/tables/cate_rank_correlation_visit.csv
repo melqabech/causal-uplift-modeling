@@ -1,0 +1,9 @@
+index,Logit interactions,S-Learner LGBM,T-Learner Logistique,T-Learner LGBM,X-Learner LGBM,R-Learner LGBM,DR-Learner LGBM,Causal Forest
+Logit interactions,1.0,0.741,0.981,0.492,0.764,0.826,0.802,0.727
+S-Learner LGBM,0.741,1.0,0.734,0.71,0.825,0.831,0.816,0.802
+T-Learner Logistique,0.981,0.734,1.0,0.485,0.756,0.818,0.792,0.712
+T-Learner LGBM,0.492,0.71,0.485,1.0,0.62,0.542,0.525,0.539
+X-Learner LGBM,0.764,0.825,0.756,0.62,1.0,0.834,0.798,0.719
+R-Learner LGBM,0.826,0.831,0.818,0.542,0.834,1.0,0.968,0.861
+DR-Learner LGBM,0.802,0.816,0.792,0.525,0.798,0.968,1.0,0.867
+Causal Forest,0.727,0.802,0.712,0.539,0.719,0.861,0.867,1.0

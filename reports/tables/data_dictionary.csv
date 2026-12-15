@@ -1,0 +1,17 @@
+variable,type,role,utilisation,interpretation
+f0,continue (float),caractéristique anonymisée (pré-traitement),variable explicative X,non interprétable économiquement
+f1,continue (float),caractéristique anonymisée (pré-traitement),variable explicative X,non interprétable économiquement
+f2,continue (float),caractéristique anonymisée (pré-traitement),variable explicative X,non interprétable économiquement
+f3,continue (float),caractéristique anonymisée (pré-traitement),variable explicative X,non interprétable économiquement
+f4,continue (float),caractéristique anonymisée (pré-traitement),variable explicative X,non interprétable économiquement
+f5,continue (float),caractéristique anonymisée (pré-traitement),variable explicative X,non interprétable économiquement
+f6,continue (float),caractéristique anonymisée (pré-traitement),variable explicative X,non interprétable économiquement
+f7,continue (float),caractéristique anonymisée (pré-traitement),variable explicative X,non interprétable économiquement
+f8,continue (float),caractéristique anonymisée (pré-traitement),variable explicative X,non interprétable économiquement
+f9,continue (float),caractéristique anonymisée (pré-traitement),variable explicative X,non interprétable économiquement
+f10,continue (float),caractéristique anonymisée (pré-traitement),variable explicative X,non interprétable économiquement
+f11,continue (float),caractéristique anonymisée (pré-traitement),variable explicative X,non interprétable économiquement
+treatment,binaire,affectation randomisée au groupe traité,traitement principal T (analyse ITT),1 = éligible à la publicité
+exposure,binaire,"exposition effective (post-affectation, dépend de l'enchère)",extension VI uniquement (jamais une variable explicative),1 = publicité affichée
+visit,binaire,résultat secondaire,Y secondaire,1 = visite du site de l'annonceur
+conversion,binaire,résultat principal,Y principal,1 = conversion
